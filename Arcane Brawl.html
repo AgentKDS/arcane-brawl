@@ -1494,7 +1494,7 @@ function namingDraw(){if(!NAMEST)return;ctx.fillStyle='rgba(16,32,31,.88)';ctx.f
 // ---------- Story menu: pick a season ----------
 function s2Save(){try{return JSON.parse(localStorage.zfS2||'null')}catch(e){return null}}
 function chRows(){return[{s:1},{s:2},{s:3},{s:4},{s:5},{s:6},{s:7},{s:8},{s:9},{s:10}]}
-function s3Locked(){try{return !localStorage.zfS2done}catch(e){return true}}function sLocked(s){try{return s===3?!localStorage.zfS2done:s===4?!localStorage.zfS3done:s===5?!localStorage.zfS4done:s===6?!localStorage.zfS5done:s===7?!localStorage.zfS6done:s===8?!localStorage.zfS7done:s===9?!localStorage.zfS8done:s===10?!localStorage.zfS9done:false}catch(e){return s>2}}
+function s3Locked(){if(typeof DEV!=='undefined'&&DEV)return false;try{return !localStorage.zfS2done}catch(e){return true}}function sLocked(s){if(typeof DEV!=='undefined'&&DEV)return false;try{return s===3?!localStorage.zfS2done:s===4?!localStorage.zfS3done:s===5?!localStorage.zfS4done:s===6?!localStorage.zfS5done:s===7?!localStorage.zfS6done:s===8?!localStorage.zfS7done:s===9?!localStorage.zfS8done:s===10?!localStorage.zfS9done:false}catch(e){return s>2}}
 function chStart(row){for(const k in tap)delete tap[k];click=0;if(sLocked(row.s)){chLockT=2;chLockS=row.s;return}SEASON=row.s;startStory(false)}
 let chLockT=0,chLockS=3;const CHY0=42,CHDY=26;
 // ---- TEMPORARY TEST chapter select (remove when asked) ----

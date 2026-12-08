@@ -7392,7 +7392,7 @@ function dragShadowFx10(){const S=SL;if(!S||!S.dragB10)return;const d=S.dragB10;
  const ride=S.ss.on&&Math.abs(P.x-d.x)<55;if(!ride&&(T*2|0)%2)tx("your dragon's shadow: ride it!",d.x,GY+16,8,'center','#e0c0ff')}
 const _fxBackD10=s10FxBack;s10FxBack=function(){_fxBackD10();try{dragShadowFx10()}catch(e){}};
 // DEV MODE: summon the baby dragon any time (no name needed), and pressing 8 while it's out keeps it around
-const _babyUpd10d=babyUpd;babyUpd=function(dt){if(typeof DEV!=='undefined'&&DEV){if(!babyName)babyName='Baby';babyCD=0;if(tap['8']&&babyT>0){babyT=babyDur();if(BB)FX.push(textFx('Stay!',BB.x,BB.y-24,'#bff8ff'))}}return _babyUpd10d(dt)};
+const _babyUpd10d=babyUpd;babyUpd=function(dt){if(typeof DEV!=='undefined'&&DEV){if(!babyName)babyName='Baby';S3WON=S4WON=S5WON=S6WON=S7WON=true;babyCD=0;if(tap['8']&&babyT>0){babyT=babyDur();if(BB)FX.push(textFx('Stay!',BB.x,BB.y-24,'#bff8ff'))}}return _babyUpd10d(dt)};
 
 // ================= Redraws of the older shape-drawn characters as real pixel sprites =================
 // Each sprite is built from the character's ORIGINAL design (same shapes, colors and features),
